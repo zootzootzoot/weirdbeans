@@ -1,0 +1,1 @@
+var e=`/weirdbeans`.replace(/\/$/,``);export{e as t};
